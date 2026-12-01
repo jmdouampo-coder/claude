@@ -1,0 +1,20 @@
+name: PhoneCleaner
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  PhoneCleaner:
+    type: application
+    platform: iOS
+    sources: [PhoneCleaner]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.phonecleaner
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Nettoyeur"
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Nettoyeur analyse vos photos pour trouver les doublons et les anciennes photos. Rien ne quitte votre iPhone."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
